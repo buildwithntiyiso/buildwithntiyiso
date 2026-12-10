@@ -53,6 +53,7 @@ I'm building a portfolio of practical projects that demonstrate my technical and
 | HydroWatch SA | AI-powered water management project |
 | C# Applications | Windows Forms and programming projects |
 | Database Projects | SQL, database design and data modelling |
+| [LodgeLink](https://github.com/buildwithntiyiso/LodgeLink) | C# Windows Forms guesthouse management system with SQL Server integration |
 
 Project repositories will be linked here as they are published.
 
